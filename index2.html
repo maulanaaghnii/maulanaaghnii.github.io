@@ -1,1174 +1,442 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hello Coders !!! — Parallax</title>
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style2.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TB. Maulana Aghni — Software Engineer Lead</title>
+  <meta name="description" content="Software Engineer Lead experienced in backend systems, IoT, ERP, workflow automation, and digital transformation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style2.css" />
 </head>
+<body>
+  <!--
+    THESIS: A web-first resume that reads like a document, not a marketing page — identity, proof, and contact in one scan.
+    OWN-WORLD: White paper, hairline rules, Inter, black ink, sticky section labels, CSS mockups instead of stock photos.
+    STORY: A hiring manager can place Mek, see the work, and reach him without a carousel or pitch deck.
+    FIRST VIEWPORT: Large statement left, facts table right, two actions under the lead: selected work and CV.
+    FORM: Pinned reference portfolio-ats-product-designer-v4.html.
+    FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+  -->
+  <a class="skip-link" href="#top">Skip to content</a>
 
-<body class="v2-parallax">
-    <header>
-        <nav class="navbar">
-            <div class="nav-brand">mekprojects<span class="brand-dot">.</span></div>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link active">Home</a></li>
-                <li><a href="#education" class="nav-link">Education</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#activity" class="nav-link">Activity</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#certificates" class="nav-link">Certificates</a></li>
-                <!-- <li><a href="#project" class="nav-link">Projects</a></li> -->
-                <!-- <li><a href="#contact" class="nav-link">Contact</a></li> -->
-                <li><a href="#contact" class="nav-link">Let's Talk</a></li>
-            </ul>
-            <div class="nav-cta">
-                <a href="https://maulanaaghni.id/wiki" class="cta-btn" target="_blank">Visit
-                    My
-                    Wiki</a>
-            </div>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </nav>
-    </header>
+  <header>
+    <div class="shell nav">
+      <a href="#top" class="brand">
+        <span class="brand-mark">MA</span>
+        <span>TB. Maulana Aghni</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span>
+      </button>
+      <nav class="nav-links" id="site-nav">
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-    <main>
-        <section id="home" class="section home parallax-section">
-            <div class="parallax-bg" data-parallax-speed="0.05" aria-hidden="true"></div>
-            <div class="container parallax-content">
-                <div class="home-content">
-                    <div class="home-text">
-                        <div class="greeting">👋 &lt;Hello Coders /&gt;</div>
-                        <h1 class="hero-title">I'm <span class="accent">Mek</span></h1>
-                        <h2 class="hero-subtitle" id="rotating-profession">Web Developer</h2>
-                        <p class="hero-desc">I am TB. Maulana Aghni, Just Call me "Mek", Im a Software Engineer Lead experienced in leading software initiatives, product development, workflow automation, and digital transformation. Skilled in translating business needs into actionable technology strategies, collaborating with stakeholders, and overseeing solutions from planning through implementation and optimization.</p>
-
-                        <!-- <div class="hero-stats">
-                            <div class="stat">
-                                <span class="stat-number">30+</span>
-                                <span class="stat-label">Projects Completed</span>
-                            </div>
-                            <div class="stat">
-                                <span class="stat-number">2+</span>
-                                <span class="stat-label">Years Experience</span>
-                            </div>
-                            <div class="stat">
-                                <span class="stat-number">20+</span>
-                                <span class="stat-label">Happy Clients</span>
-                            </div>
-                        </div> -->
-
-                        <div class="hero-actions">
-                            <a href="https://maulanaaghni.id/wiki" class="hire-btn primary">
-                                <span>Visit My Wiki</span>
-                                <i class="fas fa-arrow-right"></i>
-                            </a>
-                            <a href="./files/2026-CV-ATS-TB-MAULANA-AGHNI-20260713.pdf" class="hire-btn secondary" target="_blank">
-                                <i class="fas fa-download"></i>
-                                <span>Download CV</span>
-                            </a>
-                        </div>
-
-                        <div class="social-links">
-                            <a href="http://wa.me/6285797938103" aria-label="WhatsApp" class="social-icon whatsapp">
-                                <i class="fab fa-whatsapp"></i>
-                            </a>
-                            <a href="https://www.linkedin.com/in/maulanaaghnii/" target="_blank" aria-label="LinkedIn"
-                                class="social-icon linkedin ">
-                                <i class="fab fa-linkedin-in"></i>
-                            </a>
-                            <a href="https://github.com/maulanaaghnii" target="_blank" aria-label="GitHub"
-                                class="social-icon github">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="https://id.quora.com/profile/TB-Maulana-Aghni" target="_blank" aria-label="Quora"
-                                class="social-icon quora">
-                                <i class="fab fa-quora"></i>
-                            </a>
-                            <a href="https://www.instagram.com/maulanaaghnii/" target="_blank" aria-label="Instagram"
-                                class="social-icon instagram">
-                                <i class="fab fa-instagram"></i>
-                            </a>
-                            <a href="https://steamcommunity.com/id/mekiiiw/" target="_blank" aria-label="Steam"
-                                class="social-icon steam">
-                                <i class="fab fa-steam"></i>
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                    <div class="home-image">
-                        <div class="image-container" data-parallax-depth="0.15">
-                            <img src="images/img.jpeg" alt="Profile photo of Asep" class="profile-image">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="education" class="section about parallax-section">
-            <div class="parallax-bg" data-parallax-speed="0.04" aria-hidden="true"></div>
-            <div class="container parallax-content">
-                <div class="about-content">
-                    <div class="about-image">
-                        <div class="image-wrapper">
-                            <img src="images/lana.jpeg" alt="About Asep" class="about-img">
-                            <!-- <div class="experience-badge">
-                                <span class="badge-number">2+</span>
-                                <span class="badge-text">Years<br>Experience</span>
-                            </div> -->
-                        </div>
-                    </div>
-
-                    <div class="about-text">
-                        <h2 class="section-title">Education</h2>
-                        <div class="about-description">
-                            <p><b>Activities and Societies:</b></p>
-
-                            <p>
-                                Active member of the University Student Executive Board (BEM), building strong
-                                foundations in computer science and technology to deliver professional digital solutions
-                                across software development, data systems, cybersecurity, AI, and real-world engineering
-                                projects.
-                            </p>
-                            <!-- <p>Active member of the University Student Executive Board (BEM), contributing to
-                                organizational initiatives while building strong foundations in computer science and
-                                technology. Experienced in programming and software development, database and
-                                information systems, networking and cybersecurity, artificial intelligence and data
-                                analytics, as well as software engineering through practical, real-world projects aimed
-                                at delivering professional digital solutions.</p> -->
-
-                            <!-- <p>I specialize in creating responsive, user-friendly websites and web applications using
-                                modern frameworks and libraries. My approach combines technical expertise with creative
-                                problem-solving to deliver solutions that not only look great but also perform
-                                exceptionally.</p>
-
-                            <p>When I'm not coding, you can find me exploring new technologies, contributing to
-                                open-source projects, or sharing knowledge with the developer community through my blog
-                                and social media.</p> -->
-                        </div>
-
-                        <div class="about-highlights">
-                            <!-- <div class="highlight">
-                                <i class="fas fa-graduation-cap"></i>
-                                <div>
-                                    <h4>Education</h4>
-                                    <p>Computer Science</p>
-                                </div>
-                            </div> -->
-                            <div class="highlight">
-                                <i class="fas fa-graduation-cap"></i>
-                                <div>
-                                    <h4>Universitas Dian Nuswantoro</h4>
-                                    <p>GPA. 3.80 / 4.00</p>
-                                </div>
-                            </div>
-                            <div class="highlight">
-                                <i class="fas fa-briefcase"></i>
-                                <div>
-                                    <h4>Bachelor Thesis</h4>
-                                    <p>Use of Hash Join and Nested Loop Join Query Algorithms for Analysis of Data
-                                        Processing Speed in MySQL & PostgreSQL</p>
-                                    <br>
-                                    <p>Here the journal : <a class="accent-link"
-                                            href="https://drive.google.com/file/d/1CDU5Z3D0C3Ai-8nUuiTfoYpzs72ttp1s/view?usp=sharing"
-                                            target="_blank">Link</a>
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="about-actions">
-                            <!-- <button class="about-btn"> -->
-                            <a href="./files/2026-CV-ATS-TB-MAULANA-AGHNI-20260713.pdf" class="about-btn" target="_blank">
-                                <span>Download CV</span>
-                                <i class="fas fa-download"></i>
-                                <!-- </button> -->
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Experience Section -->
-        <section id="experience" class="section experience parallax-section">
-            <div class="parallax-bg" data-parallax-speed="0.06" aria-hidden="true"></div>
-            <div class="container parallax-content">
-                <h2 class="section-title">Work Experience</h2>
-                <div class="experience-timeline">
-                    
-                    <!-- Experience Item 1 -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="experience-header">
-                                <h3 class="job-title">Software Engineer Lead - IT Programmer</h3>
-                                <span class="experience-date">May 2026 - Present</span>
-                            </div>
-                            <h4 class="company-name">WeDoers Group</h4>
-                            <ul class="experience-desc">
-                                <li>Analyzing and mapping business processes to design workflow automation solutions that reduce manual effort and improve operational efficiency</li>
-                                <li>Leading end-to-end AI adoption from building leadership awareness and defining an AI roadmap, to implementing AI-powered solutions for business operations, with planned expansion into Sales & Marketing.</li>
-                                <li>Directing IT programming initiatives for Wedoers Group's holding company and subsidiaries, ensuring solutions are aligned with business objectives and scalable for growth.</li>
-                                <li>Developing product-based solutions across three verticals: Event Management, Creative Industry, and Corporate Services.</li>
-                                <li>Serving as technical consultant and advisor to stakeholders, translating complex technical concepts into clear, actionable strategies.</li>
-                                <li>Overseeing the full software development lifecycle from requirements gathering and architecture design to deployment and post-launch optimization.</li>
-                                <li>Collaborating cross-functionally to identify digital transformation opportunities and foster a culture of continuous improvement.</li>
-                                <li>Establishing coding standards and best practices to ensure quality and consistency across development teams.</li>
-                                <li>Evaluating and recommending emerging technologies to support the group's long-term digital strategy.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <!-- Experience Item 2 -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="experience-header">
-                                <h3 class="job-title">Software Engineer (RnD IoT Research)</h3>
-                                <span class="experience-date">Feb 2025 - Mar 2026</span>
-                            </div>
-                            <h4 class="company-name">PT Pamapersada Nusantara</h4>
-                            <ul class="experience-desc">
-                                <li>Developed and maintained RESTful APIs using .NET.</li>
-
-                                <li>Designed and explored an API Gateway using Ocelot for routing and service
-                                    management.</li>
-
-                                <li>Implemented an RFID-based smart refueling system using .NET through the iFlash Smart
-                                    Refueling service, including integration with LCR600, to automate and enhance fuel
-                                    dispensing accuracy for mining fleets.</li>
-
-                                <li>Developed an alert detection system using Python to identify over-pedal and over-RPM
-                                    events, consuming data from MQTT and displaying real-time alerts on a dashboard for
-                                    mining
-                                    operators.</li>
-
-                                <li>Explored Next.js to build modern frontend applications and integrate with backend
-                                    REST
-                                    APIs and Implemented API consumption and data fetching in Next.js, both server-side
-                                    and
-                                    client-side.</li>
-
-                                <li>Built RESTful APIs using Golang (Gin framework) with a focus on performance and
-                                    scalable architecture.</li>
-
-                                <li>Created a CLI boilerplate tool for Golang projects to generate API scaffolding and
-                                    improve
-                                    development efficiency.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Experience Item 3 -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="experience-header">
-                                <h3 class="job-title">L2 Support Engineer (Customer Success Dept.)</h3>
-                                <span class="experience-date">Dec 2024 - Feb 2025</span>
-                            </div>
-                            <h4 class="company-name">RUN System (PT Global Sukses Solusi Tbk)</h4>
-                            <ul class="experience-desc">
-                                <li>Supervising new engineers in adopting task execution approaches aimed at completing
-                                    the
-                                    application development cycle, And Helped train onboard engineers in raw query
-                                    MySQL/MariaDB and basic ERP technical development.</li>
-                                <li>Acted as a Level 2 (L2) Support Engineer, assisting Level 1 (L1) support in
-                                    resolving
-                                    technical issues reported by customers via osTicket, ensuring compliance with agreed
-                                    SLA.</li>
-                                <li>Fixing hotfixes/defects identified by the Solution team and/or Helpdesk Support
-                                    (L1), And
-                                    Documenting tickets that contain technical issues encountered by users and writing a
-                                    knowledge base for internal team reference. </li>
-                                <li>Troubleshooting technical issues experienced by users through Helpdesk Support (L1)
-                                    based
-                                    on received tickets. </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Experience Item 4 -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="experience-header">
-                                <h3 class="job-title">ERP Software Engineer (Enterprise
-                                    Product Dept.)</h3>
-                                <span class="experience-date">Mar 2024 - Dec 2024</span>
-                            </div>
-                            <h4 class=" company-name">RUN System (PT Global Sukses Solusi Tbk)</h4>
-                            <ul class="experience-desc">
-
-
-                                <li>Assist manager in implementing the OKR program regarding monitoring the
-                                    reduction in
-                                    ERP
-                                    application defect rate.</li>
-                                <li>Developing desktop-based ERP applications using the .NET Framework, C#, and
-                                    MariaDB.
-                                </li>
-                                <li>Contribute to applying ERP modules such as FICO, HCMS, HRIS, IMM, and
-                                    Procurement in
-                                    ERP applications.</li>
-                                <li>Create and develop a customer database backup system using Python with
-                                    cronjob
-                                    scheduler.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Experience Item 5 -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="experience-header">
-                                <h3 class="job-title">Computer Lab Assistant & Teaching Assistant</h3>
-                                <span class="experience-date">Oct 2021 - Dec 2021</span>
-                            </div>
-                            <h4 class="company-name">Universitas Dian Nusawantoro</h4>
-                            <ul class="experience-desc">
-                                <li>Assisting lecturers in conducting the Career Guidance program for approximately
-                                    40
-                                    final-year Informatics Engineering students to learn and use the Laravel web
-                                    framework.</li>
-                                <li>As the Coordinator of the IT Laboratory Assistant Team, responsible for
-                                    assisting
-                                    approximately 180 new students in learning the fundamentals of programming using
-                                    the
-                                    C++
-                                    programming language.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Current Activity Section -->
-        <section id="activity" class="section activity parallax-section">
-            <div class="parallax-bg" data-parallax-speed="0.05" aria-hidden="true"></div>
-            <div class="container parallax-content">
-                <h2 class="section-title">My Current Activity</h2>
-                <div class="activity-grid">
-                    <!-- Activity 1: Personal Wiki -->
-                    <div class="activity-card">
-                        <div class="activity-icon">
-                            <i class="fas fa-book-open"></i>
-                        </div>
-                        <div class="activity-info">
-                            <div class="activity-header">
-                                <h3>N+1 Problem: A Comparative Study across Multi-Language Ecosystems</h3>
-                                <!-- <div class="status-badge">
-                                    <span class="status-dot online"></span>
-                                    <span>Learning</span>
-                                </div> -->
-                            </div>
-                            <p>The N+1 Query Problem occurs when a main query triggers additional queries for each piece
-                                of data retrieved, resulting in an inefficient number of queries being executed. This
-                                often happens when accessing relational data between tables, especially in ORMs
-                                (Object-Relational Mappers), and can significantly impact application performance.</p>
-                            <div class="activity-tags">
-                                <span class="tag">#Database</span>
-                                <span class="tag">#Optimization</span>
-                                <span class="tag">#Backend</span>
-                                <span class="tag">#Performance</span>
-                                <span class="tag">#Tuning</span>
-                                <span class="tag">#Query</span>
-                                <span class="tag">#ORM</span>
-                            </div>
-                            <div class="activity-footer">
-                                <a href="https://github.com/maulanaaghnii/n-plus-one-problem" target="_blank"
-                                    class="activity-btn">See My
-                                    Progress <i class="fas fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="activity-card">
-                        <div class="activity-icon">
-                            <i class="fas fa-book-open"></i>
-                        </div>
-                        <div class="activity-info">
-                            <div class="activity-header">
-                                <h3>Personal Wiki : Notes, Tutorials, Projects, Cheat Sheets, and Research</h3>
-                                <!-- <div class="status-badge">
-                                    <span class="status-dot online"></span>
-                                    <span>Learning</span>
-                                </div> -->
-                            </div>
-                            <p>A Personal Wiki is a centralized space for organizing and storing various types of
-                                information, including personal notes, tutorials, project documentation, cheat sheets,
-                                and research. It's a versatile tool for keeping track of learning, coding practices, and
-                                ideas, making it easier to access and reference key insights as you work on different
-                                projects.</p>
-                            <div class="activity-tags">
-                                <span class="tag">#Wiki</span>
-                                <span class="tag">#Research</span>
-                                <span class="tag">#KnowledgeBase</span>
-                                <span class="tag">#Documentation</span>
-                                <span class="tag">#Notes</span>
-                                <span class="tag">#Tutorials</span>
-                                <span class="tag">#Projects</span>
-                                <span class="tag">#CheatSheet</span>
-
-                            </div>
-                            <div class="activity-footer">
-                                <a href="https://maulanaaghnii.github.io/wiki" target="_blank" class="activity-btn">See
-                                    My
-                                    Progress <i class="fas fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="activity-card">
-                        <div class="activity-icon">
-                            <i class="fas fa-book-open"></i>
-                        </div>
-                        <div class="activity-info">
-                            <div class="activity-header">
-                                <h3>Scaffoldy: Golang Boilerplate and Scaffold</h3>
-                                <!-- <div class="status-badge">
-                                    <span class="status-dot online"></span>
-                                    <span>Learning</span>
-                                </div> -->
-                            </div>
-                            <p>A Boilerplate and Scaffold for Golang backend development provides a pre-configured setup
-                                that helps developers quickly start building RESTful APIs and services. It typically
-                                includes essential components such as routing, middleware, database integration, and
-                                error handling, allowing you to focus on application logic without worrying about
-                                repetitive setup tasks.</p>
-                            <div class="activity-tags">
-                                <span class="tag">#Golang</span>
-                                <span class="tag">#Backend</span>
-                                <span class="tag">#Boilerplate</span>
-                                <span class="tag">#Scaffold</span>
-                                <span class="tag">#API</span>
-                                <span class="tag">#Development</span>
-                                <span class="tag">#RESTful</span>
-                            </div>
-                            <div class="activity-footer">
-                                <a href="https://github.com/maulanaaghnii/scaffoldy" target="_blank"
-                                    class="activity-btn">See My
-                                    Progress <i class="fas fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Activity 2: Next.js & Frontend -->
-                    <!-- <div class="activity-card">
-                        <div class="activity-icon">
-                            <i class="fab fa-react"></i>
-                        </div>
-                        <div class="activity-info">
-                            <div class="activity-header">
-                                <h3>Next.js & Frontend Ecosystem</h3>
-                                <div class="status-badge">
-                                    <span class="status-dot blue"></span>
-                                    <span>Learning</span>
-                                </div>
-                            </div>
-                            <p>Expanding my technical stack to the frontend, focusing on modern React patterns with Next.js, Server-Side Rendering (SSR), and state management.</p>
-                            <div class="activity-tags">
-                                <span class="tag">#Nextjs</span>
-                                <span class="tag">#React</span>
-                                <span class="tag">#TypeScript</span>
-                                <span class="tag">#SSR</span>
-                            </div>
-                            <div class="activity-footer">
-                                <a href="#" target="_blank" class="activity-btn">See My Progress <i class="fas fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-                    </div> -->
-
-                    <!-- Activity 3: Golang CLI Boilerplate -->
-                    <!-- <div class="activity-card">
-                        <div class="activity-icon">
-                            <i class="fas fa-terminal"></i>
-                        </div>
-                        <div class="activity-info">
-                            <div class="activity-header">
-                                <h3>Golang API Scaffolding CLI</h3>
-                                <div class="status-badge">
-                                    <span class="status-dot purple"></span>
-                                    <span>Exploring</span>
-                                </div>
-                            </div>
-                            <p>Researching and building a CLI tool to automate Golang API scaffolding with Clean Architecture, aimed at improving development efficiency.</p>
-                            <div class="activity-tags">
-                                <span class="tag">#Golang</span>
-                                <span class="tag">#CLI</span>
-                                <span class="tag">#Architecture</span>
-                                <span class="tag">#Automation</span>
-                            </div>
-                            <div class="activity-footer">
-                                <a href="#" target="_blank" class="activity-btn">See My Progress <i class="fas fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-                    </div> -->
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="section skills parallax-section">
-            <div class="parallax-bg" data-parallax-speed="0.04" aria-hidden="true"></div>
-            <div class="container parallax-content">
-                <h2 class="section-title">Technical Expertise</h2>
-                <div class="skills-wrapper-modern">
-                    <div class="skills-grid-modern">
-                        <!-- Languages -->
-                        <div class="skill-card-modern">
-                            <div class="card-header-modern">
-                                <i class="fas fa-terminal"></i>
-                                <h3>Languages</h3>
-                            </div>
-                            <div class="skills-tags-container">
-                                <div class="skill-badge-modern"><i class="fab fa-cuttlefish"></i><span>C# / .NET
-                                        8</span></div>
-                                <div class="skill-badge-modern"><i class="fas fa-code"></i><span>Golang</span></div>
-                                <div class="skill-badge-modern"><i class="fab fa-python"></i><span>Python</span></div>
-                            </div>
-                        </div>
-
-                        <!-- Backend Ecosystem -->
-                        <div class="skill-card-modern">
-                            <div class="card-header-modern">
-                                <i class="fas fa-layer-group"></i>
-                                <h3>Backend</h3>
-                            </div>
-                            <div class="skills-tags-container">
-                                <div class="skill-badge-modern"><i class="fab fa-cuttlefish"></i><span>ASP.NET
-                                        Core</span>
-                                </div>
-                                <div class="skill-badge-modern"><i class="fab fa-golang"></i><span>Gin</span></div>
-                                <div class="skill-badge-modern"><i class="fab fa-node-js"></i><span>Node.js /
-                                        Express</span></div>
-                            </div>
-                        </div>
-
-                        <!-- Architecture & Dev -->
-                        <div class="skill-card-modern">
-                            <div class="card-header-modern">
-                                <i class="fas fa-sitemap"></i>
-                                <h3>Architecture</h3>
-                            </div>
-                            <div class="skills-tags-container">
-                                <div class="skill-badge-modern"><i
-                                        class="fa-solid fa-cubes"></i><span>Microservices</span>
-                                </div>
-                                <div class="skill-badge-modern"><i class="fa-solid fa-gear"></i><span>RESTful
-                                        APIs</span>
-                                </div>
-                                <div class="skill-badge-modern"><i class="fab fa-cuttlefish"></i><span>Clean
-                                        Architecture</span></div>
-                            </div>
-                        </div>
-
-                        <!-- Infrastructure & IoT -->
-                        <div class="skill-card-modern">
-                            <div class="card-header-modern">
-                                <i class="fas fa-microchip"></i>
-                                <h3>DBMS</h3>
-                            </div>
-                            <div class="skills-tags-container">
-                                <div class="skill-badge-modern"><i class="fas fa-database"></i><span>PostgreSQL</span>
-                                </div>
-                                <div class="skill-badge-modern"><i class="fas fa-database"></i><span>MySQL</span>
-                                </div>
-                                <div class="skill-badge-modern"><i class="fas fa-database"></i><span>SQL Server</span>
-                                </div>
-
-                            </div>
-                        </div>
-                        <!-- Containerization -->
-                        <div class="skill-card-modern">
-                            <div class="card-header-modern">
-                                <i class="fas fa-microchip"></i>
-                                <h3>Infrastructure</h3>
-                            </div>
-                            <div class="skills-tags-container">
-                                <div class="skill-badge-modern"><i class="fab fa-docker"></i><span>Docker</span></div>
-                                <div class="skill-badge-modern"><i class="fab fa-ubuntu"></i><span>Ubuntu</span></div>
-                            </div>
-                        </div>
-                        <!-- Broker -->
-                        <div class="skill-card-modern">
-                            <div class="card-header-modern">
-                                <i class="fas fa-microchip"></i>
-                                <h3>Broker</h3>
-                            </div>
-                            <div class="skills-tags-container">
-                                <div class="skill-badge-modern"><i class="fas fa-exchange-alt"></i><span>Redis
-                                        PUB/SUB</span></div>
-                                <div class="skill-badge-modern"><i class="fas fa-satellite-dish"></i><span>MQTT /
-                                        IoT</span></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Services Section -->
-        <!-- <section id="service" class="section services">
-            <div class="container">
-                <h2 class="section-title">What I Do</h2>
-                <div class="services-content">
-                    <div class="services-grid">
-                        <div class="service-card">
-                            <div class="service-icon">
-                                <i class="fas fa-code"></i>
-                            </div>
-                            <h3>Web Development</h3>
-                            <p>I create responsive, modern websites using the latest technologies and best practices.
-                                From concept to deployment, I ensure your website looks great and performs perfectly.
-                            </p>
-                            <div class="service-features">
-                                <span>Responsive Design</span>
-                                <span>Performance Optimized</span>
-                                <span>SEO Friendly</span>
-                            </div>
-                        </div>
-                        <div class="service-card">
-                            <div class="service-icon">
-                                <i class="fas fa-mobile-alt"></i>
-                            </div>
-                            <h3>Mobile Development</h3>
-                            <p>Building cross-platform mobile applications that work seamlessly on both iOS and Android
-                                devices using modern frameworks and tools.</p>
-                            <div class="service-features">
-                                <span>Cross-Platform</span>
-                                <span>Native Performance</span>
-                                <span>User-Friendly</span>
-                            </div>
-                        </div>
-                        <div class="service-card">
-                            <div class="service-icon">
-                                <i class="fas fa-palette"></i>
-                            </div>
-                            <h3>UI/UX Design</h3>
-                            <p>Designing intuitive and beautiful user interfaces that provide exceptional user
-                                experiences. I focus on usability, accessibility, and visual appeal.</p>
-                            <div class="service-features">
-                                <span>User-Centered</span>
-                                <span>Modern Design</span>
-                                <span>Accessibility</span>
-                            </div>
-                        </div>
-                        <div class="service-card">
-                            <div class="service-icon">
-                                <i class="fas fa-rocket"></i>
-                            </div>
-                            <h3>Performance Optimization</h3>
-                            <p>Optimizing websites and applications for speed, scalability, and reliability. I ensure
-                                your digital products perform at their best under any conditions.</p>
-                            <div class="service-features">
-                                <span>Fast Loading</span>
-                                <span>Scalable</span>
-                                <span>Reliable</span>
-                            </div>
-                        </div>
-                        <div class="service-card">
-                            <div class="service-icon">
-                                <i class="fas fa-shopping-cart"></i>
-                            </div>
-                            <h3>E-commerce Solutions</h3>
-                            <p>Building secure and efficient e-commerce platforms that drive sales and provide excellent
-                                shopping experiences for your customers.</p>
-                            <div class="service-features">
-                                <span>Secure Payments</span>
-                                <span>Inventory Management</span>
-                                <span>Analytics</span>
-                            </div>
-                        </div>
-                        <div class="service-card">
-                            <div class="service-icon">
-                                <i class="fas fa-cogs"></i>
-                            </div>
-                            <h3>API Development</h3>
-                            <p>Creating robust and scalable APIs that power your applications. I build RESTful and
-                                GraphQL APIs with proper documentation and testing.</p>
-                            <div class="service-features">
-                                <span>RESTful APIs</span>
-                                <span>GraphQL</span>
-                                <span>Documentation</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section> -->
-
-        <!-- Certificates Section -->
-        <section id="certificates" class="section certificates parallax-section">
-            <div class="parallax-bg" data-parallax-speed="0.05" aria-hidden="true"></div>
-            <div class="container parallax-content">
-                <div class="section-header-flex">
-                    <h2 class="section-title">Certificates & Courses</h2>
-                    <div class="slider-controls-top">
-                        <button class="slider-btn prev-cert" aria-label="Previous">
-                            <i class="fas fa-chevron-left"></i>
-                        </button>
-                        <button class="slider-btn next-cert" aria-label="Next">
-                            <i class="fas fa-chevron-right"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <div class="certificates-grid">
-                    <!-- Certificate 1 FreeCodeCamp-->
-                    <div class="certificate-card">
-                        <div class="cert-header-combined">
-                            <div class="cert-thumbnail">
-                                <img src="images/certificate/freecodecamp-csharp.png" alt="FreeCodeCamp C# Logo">
-                            </div>
-                            <div class="cert-icon-box">
-                                <i class="fas fa-certificate"></i>
-                            </div>
-                        </div>
-                        <div class="cert-info">
-                            <span class="cert-issuer">FreeCodeCamp</span>
-                            <h3>Foundational C# with Microsoft</h3>
-                            <p class="cert-date">Issued Jan 2024</p>
-                            <a href="https://www.freecodecamp.org/certification/maulanaaghnii/foundational-c-sharp-with-microsoft"
-                                class="cert-link">View Certificate <i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-
-                    <!-- Certificate 2 Nginx-->
-
-                    <div class="certificate-card">
-                        <div class="cert-header-combined">
-                            <div class="cert-thumbnail">
-                                <img src="images/certificate/ccna-devnet.png" alt="Cisco Devnet Logo">
-                            </div>
-                            <div class="cert-icon-box">
-                                <i class="fas fa-award"></i>
-                            </div>
-                        </div>
-                        <div class="cert-info">
-                            <span class="cert-issuer">Cisco</span>
-                            <h3>Cisco Devnet Associate</h3>
-                            <p class="cert-date">Completed Jul 2022</p>
-                            <a href="https://www.credly.com/badges/78cfb8da-be41-4d5c-80aa-cf78b0e2ddc9?source=linked_in_profile"
-                                class="cert-link">View Certificate <i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-
-                    <!-- Certificate 3 NDG Linux Unhatched-->
-                    <div class="certificate-card">
-                        <div class="cert-header-combined">
-                            <div class="cert-thumbnail">
-                                <img src="images/certificate/ndg-linux.png" alt="NDG Linux Unhatched Logo">
-                            </div>
-                            <div class="cert-icon-box">
-                                <i class="fas fa-graduation-cap"></i>
-                            </div>
-                        </div>
-                        <div class="cert-info">
-                            <span class="cert-issuer">NDG</span>
-                            <h3>NDG - Linux Unhatched</h3>
-                            <p class="cert-date">Completed Jun 2022</p>
-                            <a href="https://drive.google.com/file/d/1lqmBgQYazKJZa1LWwAonw64ESq-J_wD4/view?usp=sharing"
-                                class="cert-link">View Certificate <i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-
-                    <!-- Certificate 4 The Python Programming Comprehensive Bootcamp -->
-                    <div class="certificate-card">
-                        <div class="cert-header-combined">
-                            <div class="cert-thumbnail">
-                                <img src="images/certificate/test.jpg" alt="Udemy Logo">
-                            </div>
-                            <div class="cert-icon-box">
-                                <i class="fas fa-award"></i>
-                            </div>
-                        </div>
-                        <div class="cert-info">
-                            <span class="cert-issuer">Udemy</span>
-                            <h3>The Python Programming Comprehensive Bootcamp</h3>
-                            <p class="cert-date">Completed May 2023</p>
-                            <a href="https://www.udemy.com/certificate/UC-7eb0599f-7246-48cc-9752-f38d98b9d488/"
-                                class="cert-link">View Certificate <i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-
-                    <!-- Certificate 5 PCAP: Programming Essentials in Python -->
-                    <div class="certificate-card">
-                        <div class="cert-header-combined">
-                            <div class="cert-thumbnail">
-                                <img src="images/certificate/test.jpg" alt="Python Institute Logo">
-                            </div>
-                            <div class="cert-icon-box">
-                                <i class="fas fa-certificate"></i>
-                            </div>
-                        </div>
-                        <div class="cert-info">
-                            <span class="cert-issuer">Python Institute OpenEDG</span>
-                            <h3>PCAP: Programming Essentials in Python</h3>
-                            <p class="cert-date">Issued May 2022</p>
-                            <a href="https://drive.google.com/file/d/1TR5Y2Hg39_wwfXOzDqu4O0U_igwf7vqH/view"
-                                class="cert-link">View Certificate <i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-
-                    <!-- Certificate 6 SQL Injection-->
-                    <div class="certificate-card">
-                        <div class="cert-header-combined">
-                            <div class="cert-thumbnail">
-                                <img src="images/certificate/udemy-sqlinjection.png" alt="Udemy SQL Injection Logo">
-                            </div>
-                            <div class="cert-icon-box">
-                                <i class="fas fa-medal"></i>
-                            </div>
-                        </div>
-                        <div class="cert-info">
-                            <span class="cert-issuer">Udemy</span>
-                            <h3>SQL Injection Cyber Security Course</h3>
-                            <p class="cert-date">Issued May 2023</p>
-                            <a href="https://www.udemy.com/certificate/UC-ea409af8-72fa-4161-951e-9aedd4d36985/"
-                                class="cert-link">View Certificate <i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-
-                    <!-- Certificate 7 Java Training Complete Course 2022-->
-                    <div class="certificate-card">
-                        <div class="cert-header-combined">
-                            <div class="cert-thumbnail">
-                                <img src="images/certificate/udemy-java.png" alt="Cisco Devnet Logo">
-                            </div>
-                            <div class="cert-icon-box">
-                                <i class="fas fa-graduation-cap"></i>
-                            </div>
-                        </div>
-                        <div class="cert-info">
-                            <span class="cert-issuer">Udemy</span>
-                            <h3>Java Training Complete Course 2022</h3>
-                            <p class="cert-date">Completed Mar 2024</p>
-                            <a href="https://www.udemy.com/certificate/UC-bcc5ab5a-99c9-4e87-a75e-52ade9e52ba7/"
-                                class="cert-link">View Certificate <i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-
-                    <!-- Certificate 8 Cisco Devnet-->
-                    <div class="certificate-card">
-                        <div class="cert-header-combined">
-                            <div class="cert-thumbnail">
-                                <img src="images/certificate/udemy-nginx.jpg" alt="Nginx Logo">
-                            </div>
-                            <div class="cert-icon-box">
-                                <i class="fas fa-medal"></i>
-                            </div>
-                        </div>
-                        <div class="cert-info">
-                            <span class="cert-issuer">Udemy</span>
-                            <h3>NGINX Web Server from scratch</h3>
-                            <p class="cert-date">Issued May 2023</p>
-                            <a href="https://www.udemy.com/certificate/UC-b3c66108-28eb-4457-84c7-ea5620bb3c4b/"
-                                class="cert-link">View Certificate <i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-
-                    <!-- Certificate 9 Cisco Switching Routing-->
-                    <div class="certificate-card">
-                        <div class="cert-header-combined">
-                            <div class="cert-thumbnail">
-                                <img src="images/certificate/ccna-switching.png" alt="Cisco Switching Routing Logo">
-                            </div>
-                            <div class="cert-icon-box">
-                                <i class="fas fa-graduation-cap"></i>
-                            </div>
-                        </div>
-                        <div class="cert-info">
-                            <span class="cert-issuer">Cisco</span>
-                            <h3>Cisco Switching, Routing, and Wireless Essentials</h3>
-                            <p class="cert-date">Completed Apr 2022</p>
-                            <a href="https://www.credly.com/badges/eea7a153-ec65-467f-b7aa-13fcc40d1484?source=linked_in_profile"
-                                class="cert-link">View Certificate <i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-
-                    <!-- Certificate 10 -->
-                    <div class="certificate-card">
-                        <div class="cert-header-combined">
-                            <div class="cert-thumbnail">
-                                <img src="images/certificate/ccna-enterprise.png"
-                                    alt="Cisco Enterprise Networking Logo">
-                            </div>
-                            <div class="cert-icon-box">
-                                <i class="fas fa-award"></i>
-                            </div>
-                        </div>
-                        <div class="cert-info">
-                            <span class="cert-issuer">Udemy</span>
-                            <h3>Enterprise Networking, Security, and Automation</h3>
-                            <p class="cert-date">Completed Mar 2022</p>
-                            <a href="https://www.credly.com/badges/68ac0cb5-ffe6-49c3-85cc-1cd56040da4d?source=linked_in_profile"
-                                class="cert-link">View Certificate <i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <!-- <section id="project" class="section projects">
-            <div class="container">
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="projects-content">
-                    <div class="projects-grid">
-                        <div class="project-card">
-                            <div class="project-image">
-                                <img src="images/Cleveroad.jpg" alt="Project 1">
-                                <div class="project-overlay">
-                                    <div class="project-links">
-                                        <a href="#" class="project-link">
-                                            <i class="fas fa-external-link-alt"></i>
-                                        </a>
-                                        <a href="#" class="project-link">
-                                            <i class="fab fa-github"></i>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="project-info">
-                                <h3>E-commerce Platform</h3>
-                                <p>A full-stack e-commerce solution built with React, Node.js, and MongoDB. Features
-                                    include user authentication, payment processing, and admin dashboard.</p>
-                                <div class="project-tech">
-                                    <span>React</span>
-                                    <span>Node.js</span>
-                                    <span>MongoDB</span>
-                                    <span>Stripe</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card">
-                            <div class="project-image">
-                                <img src="images/Task manager app.jpg" alt="Project 2">
-                                <div class="project-overlay">
-                                    <div class="project-links">
-                                        <a href="#" class="project-link">
-                                            <i class="fas fa-external-link-alt"></i>
-                                        </a>
-                                        <a href="#" class="project-link">
-                                            <i class="fab fa-github"></i>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="project-info">
-                                <h3>Task Management App</h3>
-                                <p>A collaborative task management application with real-time updates, drag-and-drop
-                                    functionality, and team collaboration features.</p>
-                                <div class="project-tech">
-                                    <span>Vue.js</span>
-                                    <span>Firebase</span>
-                                    <span>Tailwind CSS</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card">
-                            <div class="project-image">
-                                <img src="images/Weather Forecast Dashboard.jpg" alt="Project 3">
-                                <div class="project-overlay">
-                                    <div class="project-links">
-                                        <a href="#" class="project-link">
-                                            <i class="fas fa-external-link-alt"></i>
-                                        </a>
-                                        <a href="#" class="project-link">
-                                            <i class="fab fa-github"></i>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="project-info">
-                                <h3>Weather Dashboard</h3>
-                                <p>An interactive weather dashboard with location-based forecasts, weather maps, and
-                                    historical data visualization.</p>
-                                <div class="project-tech">
-                                    <span>JavaScript</span>
-                                    <span>Chart.js</span>
-                                    <span>OpenWeather API</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card">
-                            <div class="project-image">
-                                <img src="images/pf.png" alt="Project 4">
-                                <div class="project-overlay">
-                                    <div class="project-links">
-                                        <a href="#" class="project-link">
-                                            <i class="fas fa-external-link-alt"></i>
-                                        </a>
-                                        <a href="#" class="project-link">
-                                            <i class="fas fa-external-link-alt"></i>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="project-info">
-                                <h3>Portfolio Website</h3>
-                                <p>A modern, responsive portfolio website showcasing creative work with smooth
-                                    animations and interactive elements.</p>
-                                <div class="project-tech">
-                                    <span>HTML5</span>
-                                    <span>CSS3</span>
-                                    <span>JavaScript</span>
-                                    <span>GSAP</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card">
-                            <div class="project-image">
-                                <img src="images/WordPress dashboard design concept.jpg" alt="Project 5">
-                                <div class="project-overlay">
-                                    <div class="project-links">
-                                        <a href="#" class="project-link">
-                                            <i class="fas fa-external-link-alt"></i>
-                                        </a>
-                                        <a href="#" class="project-link">
-                                            <i class="fab fa-github"></i>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="project-info">
-                                <h3>Blog Platform</h3>
-                                <p>A full-featured blog platform with CMS capabilities, user management, and SEO
-                                    optimization features.</p>
-                                <div class="project-tech">
-                                    <span>Next.js</span>
-                                    <span>Prisma</span>
-                                    <span>PostgreSQL</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card">
-                            <div class="project-image">
-                                <img src="images/Dashboard - Social Media Analytics.jpg" alt="Project 6">
-                                <div class="project-overlay">
-                                    <div class="project-links">
-                                        <a href="#" class="project-link">
-                                            <i class="fas fa-external-link-alt"></i>
-                                        </a>
-                                        <a href="#" class="project-link">
-                                            <i class="fab fa-github"></i>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="project-info">
-                                <h3>Social Media Dashboard</h3>
-                                <p>A comprehensive social media management dashboard with analytics, scheduling, and
-                                    multi-platform integration.</p>
-                                <div class="project-tech">
-                                    <span>React</span>
-                                    <span>D3.js</span>
-                                    <span>Express.js</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section> -->
-
-        <!-- Contact Section -->
-        <section id="contact" class="section contact parallax-section">
-            <div class="parallax-bg" data-parallax-speed="0.03" aria-hidden="true"></div>
-            <div class="container parallax-content">
-                <div class="contact-wrapper">
-                    <div class="contact-header">
-                        <h2 class="section-title">Get In Touch</h2>
-                        <p class="section-subtitle">Have a project in mind? Let's build something amazing together.</p>
-                    </div>
-
-                    <div class="contact-grid">
-                        <div class="contact-info-card">
-                            <h3>Contact Information</h3>
-                            <p>Say Hi, and I will get back to you within 24 hours.</p>
-
-                            <div class="info-items">
-                                <a href="mailto:maulanaaghni.contact@gmail.com" class="info-item">
-                                    <div class="icon-box">
-                                        <i class="fas fa-envelope"></i>
-                                    </div>
-                                    <div class="info-text">
-                                        <!-- <span>Email Me</span> -->
-                                        <p>maulanaaghni.contact@gmail.com</p>
-                                    </div>
-                                </a>
-                                <a href="tel:+6285797938103" class="info-item">
-                                    <div class="icon-box">
-                                        <i class="fas fa-phone"></i>
-                                    </div>
-                                    <div class="info-text">
-                                        <!-- <span>Call Me</span> -->
-                                        <p>+62 857 9793 8103</p>
-                                    </div>
-                                </a>
-                                <div class="info-item">
-                                    <div class="icon-box">
-                                        <i class="fas fa-map-marker-alt"></i>
-                                    </div>
-                                    <div class="info-text">
-                                        <!-- <span>Location</span> -->
-                                        <p>East Jakarta, Indonesia</p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="social-links-minimal">
-                                <a href="https://www.linkedin.com/in/maulana-aghni/" target="_blank"><i
-                                        class="fab fa-linkedin-in"></i></a>
-                                <a href="https://github.com/maulanaaghni" target="_blank"><i
-                                        class="fab fa-github"></i></a>
-                                <a href="https://www.instagram.com/maulanaaghni/" target="_blank"><i
-                                        class="fab fa-instagram"></i></a>
-                                <a href="https://wa.me/6285797938103" target="_blank"><i
-                                        class="fab fa-whatsapp"></i></a>
-                                <a href="https://www.quora.com/profile/Maulana-Aghni" target="_blank"><i
-                                        class="fab fa-quora"></i></a>
-                                <a href="https://medium.com/@maulanaaghnii" target="_blank"><i
-                                        class="fab fa-medium"></i></a>
-                                <a href="https://steamcommunity.com/id/mekiiiw/" target="_blank"><i
-                                        class="fab fa-steam"></i></a>
-                                <a href="https://www.youtube.com/@maulanaaghnii" target="_blank"><i
-                                        class="fab fa-youtube"></i></a>
-
-
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">mekprojects<span class="brand-dot">.</span></div>
-                <p class="copyright">&copy; 2024 <span>Maulana Aghni</span>. All rights reserved.</p>
-                <div class="footer-credit">Designed with <i class="fas fa-heart"></i> for Backend Excellence</div>
-            </div>
+  <main id="top" class="shell">
+    <section class="hero">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Open to selected opportunities</div>
+        <h1>Software engineer focused on useful systems.</h1>
+        <p class="hero-lead">I lead software initiatives across product development, workflow automation, and digital transformation — from planning through implementation and optimization.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#work">View selected work</a>
+          <a class="btn secondary" href="./files/2026-CV-ATS-TB-MAULANA-AGHNI-20260713.pdf" target="_blank" rel="noopener">Download CV</a>
         </div>
-    </footer>
+      </div>
 
-    <script src="script2.js"></script>
+      <aside class="hero-aside">
+        <figure class="hero-photo">
+          <img src="images/img.jpeg" alt="Portrait of TB. Maulana Aghni" width="640" height="800" />
+        </figure>
+        <div class="hero-meta">
+          <div class="meta-row"><span>Based in</span><span>East Jakarta, Indonesia</span></div>
+          <div class="meta-row"><span>Role</span><span>Software Engineer Lead</span></div>
+          <div class="meta-row"><span>Focus</span><span>Backend, IoT, Product Engineering</span></div>
+          <div class="meta-row"><span>Email</span><span><a href="mailto:maulanaaghni.contact@gmail.com">maulanaaghni.contact@gmail.com</a></span></div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about">
+      <div class="section-label">
+        <div class="index">01</div>
+        <h2>Profile</h2>
+        <p>A short, readable summary instead of a marketing paragraph.</p>
+      </div>
+      <div>
+        <p class="about-copy">I work across software engineering, system design, and technical leadership — usually where the goal is not more features, but a system that is clear, maintainable, and actually used.</p>
+        <p class="about-note">TB. Maulana Aghni — call me Mek. Currently Software Engineer Lead at WeDoers Group. Previously built IoT and backend systems for mining operations at Pamapersada, and ERP software at RUN System. Notes and research live on my <a href="https://maulanaaghni.id/wiki" target="_blank" rel="noopener">personal wiki</a>.</p>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="section-label">
+        <div class="index">02</div>
+        <h2>Experience</h2>
+        <p>Impact, scope, and ownership. No inflated job-description language.</p>
+      </div>
+      <div class="experience-list">
+        <article class="experience-item">
+          <div class="exp-date">May 2026 — Present</div>
+          <div>
+            <div class="exp-head">
+              <div>
+                <h3 class="exp-title">Software Engineer Lead</h3>
+                <div class="exp-company">WeDoers Group</div>
+              </div>
+              <div class="exp-location">Jakarta, Indonesia</div>
+            </div>
+            <ul class="exp-points">
+              <li>Map business processes into workflow automation that reduces manual work across the holding company and subsidiaries.</li>
+              <li>Lead AI adoption from leadership awareness and roadmap through operational implementation, with planned expansion into Sales &amp; Marketing.</li>
+              <li>Own the software lifecycle from requirements and architecture to deployment, covering Event Management, Creative Industry, and Corporate Services.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="experience-item">
+          <div class="exp-date">Feb 2025 — Mar 2026</div>
+          <div>
+            <div class="exp-head">
+              <div>
+                <h3 class="exp-title">Software Engineer, RnD IoT Research</h3>
+                <div class="exp-company">PT Pamapersada Nusantara</div>
+              </div>
+              <div class="exp-location">Indonesia</div>
+            </div>
+            <ul class="exp-points">
+              <li>Built an RFID-based smart refueling system in .NET (iFlash), including LCR600 integration, to automate fuel dispensing for mining fleets.</li>
+              <li>Developed a Python alert system for over-pedal and over-RPM events from MQTT, with a real-time dashboard for operators.</li>
+              <li>Designed REST APIs in .NET and Go, explored an Ocelot API Gateway, and built a CLI boilerplate for Golang API scaffolding.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="experience-item">
+          <div class="exp-date">Dec 2024 — Feb 2025</div>
+          <div>
+            <div class="exp-head">
+              <div>
+                <h3 class="exp-title">L2 Support Engineer</h3>
+                <div class="exp-company">RUN System (PT Global Sukses Solusi Tbk)</div>
+              </div>
+              <div class="exp-location">Jakarta, Indonesia</div>
+            </div>
+            <ul class="exp-points">
+              <li>Resolved customer issues as L2 support via osTicket, keeping work inside agreed SLA and documenting a knowledge base for the team.</li>
+              <li>Shipped hotfixes for defects raised by the Solution team and L1 helpdesk.</li>
+              <li>Trained onboard engineers on raw MySQL/MariaDB queries and ERP technical development.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="experience-item">
+          <div class="exp-date">Mar 2024 — Dec 2024</div>
+          <div>
+            <div class="exp-head">
+              <div>
+                <h3 class="exp-title">ERP Software Engineer</h3>
+                <div class="exp-company">RUN System (PT Global Sukses Solusi Tbk)</div>
+              </div>
+              <div class="exp-location">Jakarta, Indonesia</div>
+            </div>
+            <ul class="exp-points">
+              <li>Developed desktop ERP applications in .NET Framework, C#, and MariaDB across FICO, HCMS, HRIS, IMM, and Procurement.</li>
+              <li>Supported an OKR program to monitor reduction in ERP application defect rate.</li>
+              <li>Built a customer database backup system in Python with cron scheduling.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="experience-item">
+          <div class="exp-date">Oct 2021 — Dec 2021</div>
+          <div>
+            <div class="exp-head">
+              <div>
+                <h3 class="exp-title">Computer Lab Assistant &amp; Teaching Assistant</h3>
+                <div class="exp-company">Universitas Dian Nuswantoro</div>
+              </div>
+              <div class="exp-location">Semarang, Indonesia</div>
+            </div>
+            <ul class="exp-points">
+              <li>Coordinated the IT laboratory assistant team supporting around 180 new students learning C++ fundamentals.</li>
+              <li>Assisted lecturers in a Career Guidance program teaching Laravel to around 40 final-year Informatics Engineering students.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="section-label">
+        <div class="index">03</div>
+        <h2>Selected work</h2>
+        <p>Only projects that show engineering judgment or business impact.</p>
+      </div>
+
+      <div class="projects">
+        <article class="project">
+          <div class="project-info">
+            <div>
+              <div class="project-kicker">Internal Platform · 2025</div>
+              <h3>iFlash Smart Refueling</h3>
+              <p>An RFID-based refueling service for mining fleets, integrating .NET with LCR600 hardware to automate dispensing and improve fuel accuracy in the field.</p>
+            </div>
+            <div class="project-footer">
+              <span>.NET</span><span>RFID</span><span>LCR600</span><span>REST API</span>
+            </div>
+          </div>
+          <div class="project-visual">
+            <div class="mockup" data-variant="ops" aria-hidden="true">
+              <div class="mockup-top"><i></i><i></i><i></i></div>
+              <div class="mockup-body">
+                <div class="mock-sidebar"></div>
+                <div class="mock-content">
+                  <div class="bar sm"></div>
+                  <div class="bar"></div>
+                  <div class="bar md"></div>
+                  <div class="mock-card"></div>
+                  <div class="mock-card"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-info">
+            <div>
+              <div class="project-kicker">Data Product · 2025</div>
+              <h3>Fleet Alert Detection</h3>
+              <p>A detection service that consumes MQTT telemetry, flags over-pedal and over-RPM events, and surfaces real-time alerts on an operator dashboard.</p>
+            </div>
+            <div class="project-footer">
+              <span>Python</span><span>MQTT</span><span>Dashboard</span><span>IoT</span>
+            </div>
+          </div>
+          <div class="project-visual">
+            <div class="mockup" data-variant="iot" aria-hidden="true">
+              <div class="mockup-top"><i></i><i></i><i></i></div>
+              <div class="mockup-body">
+                <div class="mock-sidebar"></div>
+                <div class="mock-content">
+                  <div class="bar md"></div>
+                  <div class="bar sm"></div>
+                  <div class="mock-card"></div>
+                  <div class="bar"></div>
+                  <div class="mock-card"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-info">
+            <div>
+              <div class="project-kicker">Product Engineering · 2024</div>
+              <h3>Enterprise ERP Modules</h3>
+              <p>Desktop ERP development covering finance, HR, inventory, and procurement — plus a scheduled Python backup path for customer databases.</p>
+            </div>
+            <div class="project-footer">
+              <span>.NET Framework</span><span>C#</span><span>MariaDB</span><span>Python</span>
+            </div>
+          </div>
+          <div class="project-visual">
+            <div class="mockup" aria-hidden="true">
+              <div class="mockup-top"><i></i><i></i><i></i></div>
+              <div class="mockup-body">
+                <div class="mock-sidebar"></div>
+                <div class="mock-content">
+                  <div class="bar sm"></div>
+                  <div class="mock-card"></div>
+                  <div class="bar md"></div>
+                  <div class="mock-card"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-label">
+        <div class="index">04</div>
+        <h2>Capabilities</h2>
+        <p>Grouped by what you can actually do, not a wall of logos.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Backend</h3>
+          <p>C# / .NET 8, ASP.NET Core, Golang (Gin), Python, Node.js / Express, REST APIs, authentication, application architecture.</p>
+        </div>
+        <div class="skill-group">
+          <h3>Data &amp; Messaging</h3>
+          <p>PostgreSQL, MySQL, MariaDB, SQL Server, Redis PUB/SUB, MQTT, reporting and operational data workflows.</p>
+        </div>
+        <div class="skill-group">
+          <h3>Infrastructure</h3>
+          <p>Docker, Ubuntu / Linux, Nginx, reverse proxy, scheduled jobs, self-hosted services, deployment operations.</p>
+        </div>
+        <div class="skill-group">
+          <h3>Product Engineering</h3>
+          <p>Internal tools, ERP modules, IoT operational systems, admin dashboards, workflow software.</p>
+        </div>
+        <div class="skill-group">
+          <h3>Architecture</h3>
+          <p>Microservices, Clean Architecture, API Gateway (Ocelot), service boundaries, pragmatic trade-offs.</p>
+        </div>
+        <div class="skill-group">
+          <h3>Automation &amp; AI</h3>
+          <p>Business process mapping, workflow automation, AI adoption roadmaps, assisted operational processes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="section-label">
+        <div class="index">05</div>
+        <h2>Education</h2>
+        <p>Keep it brief unless education is a major differentiator.</p>
+      </div>
+      <div>
+        <div class="education-item">
+          <div>
+            <h3>Bachelor of Informatics Engineering</h3>
+            <p>Universitas Dian Nuswantoro · Semarang</p>
+            <p>Thesis: Hash Join vs Nested Loop Join for data processing speed in MySQL &amp; PostgreSQL. <a href="https://drive.google.com/file/d/1CDU5Z3D0C3Ai-8nUuiTfoYpzs72ttp1s/view?usp=sharing" target="_blank" rel="noopener">Read the journal</a></p>
+          </div>
+          <div class="education-year">GPA 3.80 / 4.00</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certificates">
+      <div class="section-label">
+        <div class="index">06</div>
+        <h2>Certificates</h2>
+        <p>Courses that support the work, not a gallery of badges.</p>
+      </div>
+      <div>
+        <article class="cert-item">
+          <div>
+            <h3>Foundational C# with Microsoft</h3>
+            <p>freeCodeCamp</p>
+            <a href="https://www.freecodecamp.org/certification/maulanaaghnii/foundational-c-sharp-with-microsoft" target="_blank" rel="noopener">View certificate</a>
+          </div>
+          <div class="cert-year">Jan 2024</div>
+        </article>
+        <article class="cert-item">
+          <div>
+            <h3>Java Training Complete Course 2022</h3>
+            <p>Udemy</p>
+            <a href="https://www.udemy.com/certificate/UC-bcc5ab5a-99c9-4e87-a75e-52ade9e52ba7/" target="_blank" rel="noopener">View certificate</a>
+          </div>
+          <div class="cert-year">Mar 2024</div>
+        </article>
+        <article class="cert-item">
+          <div>
+            <h3>The Python Programming Comprehensive Bootcamp</h3>
+            <p>Udemy</p>
+            <a href="https://www.udemy.com/certificate/UC-7eb0599f-7246-48cc-9752-f38d98b9d488/" target="_blank" rel="noopener">View certificate</a>
+          </div>
+          <div class="cert-year">May 2023</div>
+        </article>
+        <article class="cert-item">
+          <div>
+            <h3>SQL Injection Cyber Security Course</h3>
+            <p>Udemy</p>
+            <a href="https://www.udemy.com/certificate/UC-ea409af8-72fa-4161-951e-9aedd4d36985/" target="_blank" rel="noopener">View certificate</a>
+          </div>
+          <div class="cert-year">May 2023</div>
+        </article>
+        <article class="cert-item">
+          <div>
+            <h3>NGINX Web Server from scratch</h3>
+            <p>Udemy</p>
+            <a href="https://www.udemy.com/certificate/UC-b3c66108-28eb-4457-84c7-ea5620bb3c4b/" target="_blank" rel="noopener">View certificate</a>
+          </div>
+          <div class="cert-year">May 2023</div>
+        </article>
+        <article class="cert-item">
+          <div>
+            <h3>Cisco DevNet Associate</h3>
+            <p>Cisco</p>
+            <a href="https://www.credly.com/badges/78cfb8da-be41-4d5c-80aa-cf78b0e2ddc9?source=linked_in_profile" target="_blank" rel="noopener">View certificate</a>
+          </div>
+          <div class="cert-year">Jul 2022</div>
+        </article>
+        <article class="cert-item">
+          <div>
+            <h3>NDG Linux Unhatched</h3>
+            <p>NDG</p>
+            <a href="https://drive.google.com/file/d/1lqmBgQYazKJZa1LWwAonw64ESq-J_wD4/view?usp=sharing" target="_blank" rel="noopener">View certificate</a>
+          </div>
+          <div class="cert-year">Jun 2022</div>
+        </article>
+        <article class="cert-item">
+          <div>
+            <h3>PCAP: Programming Essentials in Python</h3>
+            <p>Python Institute OpenEDG</p>
+            <a href="https://drive.google.com/file/d/1TR5Y2Hg39_wwfXOzDqu4O0U_igwf7vqH/view" target="_blank" rel="noopener">View certificate</a>
+          </div>
+          <div class="cert-year">May 2022</div>
+        </article>
+        <article class="cert-item">
+          <div>
+            <h3>Cisco Switching, Routing, and Wireless Essentials</h3>
+            <p>Cisco</p>
+            <a href="https://www.credly.com/badges/eea7a153-ec65-467f-b7aa-13fcc40d1484?source=linked_in_profile" target="_blank" rel="noopener">View certificate</a>
+          </div>
+          <div class="cert-year">Apr 2022</div>
+        </article>
+        <article class="cert-item">
+          <div>
+            <h3>Enterprise Networking, Security, and Automation</h3>
+            <p>Cisco</p>
+            <a href="https://www.credly.com/badges/68ac0cb5-ffe6-49c3-85cc-1cd56040da4d?source=linked_in_profile" target="_blank" rel="noopener">View certificate</a>
+          </div>
+          <div class="cert-year">Mar 2022</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-label">
+        <div class="index">07</div>
+        <h2>Contact</h2>
+        <p>Simple ending. No giant CTA banner.</p>
+      </div>
+      <div class="contact-panel">
+        <div>
+          <h2>Open to building useful things.</h2>
+          <p>If this experience fits what you are working on, reach out. I usually reply within a day.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:maulanaaghni.contact@gmail.com"><span>Email</span><span>maulanaaghni.contact@gmail.com ↗</span></a>
+          <a href="https://www.linkedin.com/in/maulanaaghnii/" target="_blank" rel="noopener"><span>LinkedIn</span><span>/in/maulanaaghnii ↗</span></a>
+          <a href="https://github.com/maulanaaghnii" target="_blank" rel="noopener"><span>GitHub</span><span>/maulanaaghnii ↗</span></a>
+          <a href="https://maulanaaghni.id/wiki" target="_blank" rel="noopener"><span>Wiki</span><span>maulanaaghni.id/wiki ↗</span></a>
+          <a href="https://wa.me/6285797938103" target="_blank" rel="noopener"><span>WhatsApp</span><span>+62 857 9793 8103 ↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell">
+    <span>© <span data-year>2026</span> TB. Maulana Aghni</span>
+    <span>Built as a web-first resume.</span>
+  </footer>
+
+  <script src="script2.js"></script>
 </body>
-
 </html>
