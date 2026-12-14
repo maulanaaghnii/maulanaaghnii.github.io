@@ -45,6 +45,7 @@ mark { color: inherit; background: linear-gradient(var(--lime), var(--lime)) 0 8
 @keyframes up { from { opacity: 0; transform: translateY(24px); } }
 .hero-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; animation: up .9s var(--ease) .25s both; }
 .hero-foot p { max-width: 440px; color: var(--muted); }
+.hero-foot strong { color: var(--ink); white-space: nowrap; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
 .wiki { display: inline-block; margin-top: 12px; }
 .btn { display: inline-block; background: var(--ink); color: #fff; text-decoration: none; font-weight: 600; padding: 15px 24px; border-radius: 999px; transition: transform .3s var(--ease), background .25s, color .25s; }
